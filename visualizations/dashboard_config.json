@@ -1,0 +1,23 @@
+{
+    "dashboard_title": "Global Supply Chain Executive View",
+    "charts": [
+        {
+            "type": "bar",
+            "title": "Cycle Time by Region",
+            "metric": "hours",
+            "goal": "reduce by 18%"
+        },
+        {
+            "type": "line",
+            "title": "Material Cost Trends",
+            "metric": "USD",
+            "trend": "down 15%"
+        }
+    ],
+    "data_sources": [
+        "inventory_db",
+        "logistics_api",
+        "sap_extracts"
+    ],
+    "refresh_rate": "daily"
+}
